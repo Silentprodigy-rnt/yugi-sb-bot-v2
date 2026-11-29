@@ -2223,8 +2223,8 @@ date,league,event_id,start_utc,away,home,line,over_price,under_price,book,h2h_ga
 2026-11-27,NHL,401892807,2026-11-28T00:30:00+00:00,Winnipeg Jets,New York Islanders,6.5,-110,-110,DraftKings,10,6.40,7.00,0.10,-0.50,6.62,6.5,,,,,,,,,6.5,,,,4,under
 2026-11-27,NHL,401892808,2026-11-28T01:00:00+00:00,Pittsburgh Penguins,Buffalo Sabres,6.5,-115,-105,DraftKings,10,6.40,6.00,0.10,0.50,6.36,6.5,,,,,,,,,6.5,,,,9,over
 2026-11-27,NHL,401892809,2026-11-28T01:00:00+00:00,Seattle Kraken,Edmonton Oilers,6.5,-108,-112,DraftKings,10,6.00,5.50,0.50,1.00,6.80,6.5,,,,,,,,,6.5,,,,6,under
-2026-11-28,NBA,401910046,2026-11-28T22:00:00+00:00,Orlando Magic,Washington Wizards,218.5,-112,-108,DraftKings,10,220.80,217.00,-2.30,1.50,228.12,218.5,,,,,,,,,218.5,,,,,
-2026-11-28,NBA,401910047,2026-11-28T23:00:00+00:00,Brooklyn Nets,Charlotte Hornets,212.5,-108,-112,DraftKings,10,212.60,211.00,-0.10,1.50,224.10,212.5,,,,,,,,,212.5,,,,,
+2026-11-28,NBA,401910046,2026-11-28T22:00:00+00:00,Orlando Magic,Washington Wizards,218.5,-112,-108,DraftKings,10,220.80,217.00,-2.30,1.50,228.12,218.5,,,,,,,,,218.5,,,,207,under
+2026-11-28,NBA,401910047,2026-11-28T23:00:00+00:00,Brooklyn Nets,Charlotte Hornets,212.5,-108,-112,DraftKings,10,212.60,211.00,-0.10,1.50,224.10,212.5,,,,,,,,,212.5,,,,234,over
 2026-11-28,NBA,401910048,2026-11-29T01:00:00+00:00,Indiana Pacers,Chicago Bulls,231.5,-110,-110,DraftKings,10,236.80,232.00,-5.30,-0.50,238.75,231.5,over,Lean,-110,231.5,2:54 PM,0.653,0.129,,231.5,,,,,
 2026-11-28,NBA,401910049,2026-11-29T01:00:00+00:00,Oklahoma City Thunder,Milwaukee Bucks,224.5,-115,-105,DraftKings,10,222.20,222.50,2.30,2.00,227.27,224.5,,,,,,,,,224.5,,,,,
 2026-11-28,NBA,401910050,2026-11-29T01:30:00+00:00,Philadelphia 76ers,Houston Rockets,219.5,-115,-105,DraftKings,10,241.00,242.50,-21.50,-23.00,226.37,219.5,over,Lean,-115,219.5,2:54 PM,0.645,0.110,,219.5,,,,,
@@ -2264,7 +2264,7 @@ date,league,event_id,start_utc,away,home,line,over_price,under_price,book,h2h_ga
 2026-11-28,NCAAB,401925783,2026-11-29T00:30:00+00:00,South Carolina State Bulldogs,Duquesne Dukes,142.5,-107,-113,DraftKings,,,,,,143.88,142.5,,,,,,,,,142.5,,,,,
 2026-11-28,NCAAB,401919851,2026-11-29T01:00:00+00:00,Stonehill Skyhawks,Notre Dame Fighting Irish,149.5,-110,OFF,DraftKings,,,,,,151.59,149.5,,,,,,,,,149.5,,,,,
 2026-11-28,NCAAB,401916308,2026-11-29T01:00:00+00:00,California Golden Bears,Minnesota Golden Gophers,143.5,-106,-114,DraftKings,,,,,,151.00,143.5,,,,,,,,,143.5,,,,,
-2026-11-28,NCAAB,401917551,2026-11-29T03:00:00+00:00,Loyola Marymount Lions,UC San Diego Tritons,153.5,-106,-114,DraftKings,,,,,,159.26,153.5,,,,,,,,,153.5,,,,,
+2026-11-28,NCAAB,401917551,2026-11-29T03:00:00+00:00,Loyola Marymount Lions,UC San Diego Tritons,153.5,-108,-112,DraftKings,,,,,,159.26,153.5,,,,,,,,,153.5,,,,,
 2026-11-28,NCAAB,401920536,2026-11-29T03:30:00+00:00,Louisville Cardinals,Creighton Bluejays,158.5,-110,-110,DraftKings,,,,,,156.84,158.5,,,,,,,,,158.5,,,,,
 2026-11-28,NCAAF,401858317,2026-11-28T20:00:00+00:00,Virginia Cavaliers,Virginia Tech Hokies,50.5,-108,-112,DraftKings,10,51.00,53.50,-0.50,-3.00,55.21,50.5,,,,,,,,,50.5,,,,,
 2026-11-28,NCAAF,401869939,2026-11-28T20:00:00+00:00,Troy Trojans,Arkansas State Red Wolves,47.5,-105,-115,DraftKings,8,55.12,52.50,-7.62,-5.00,50.11,47.5,,,,,,,,,47.5,,,,,
@@ -2292,7 +2292,7 @@ date,league,event_id,start_utc,away,home,line,over_price,under_price,book,h2h_ga
 2026-11-28,NCAAF,401858315,2026-11-29T00:30:00+00:00,Pittsburgh Panthers,California Golden Bears,47.5,-105,-115,DraftKings,,,,,,55.12,47.5,,,,,,,,,47.5,,,,,
 2026-11-28,NCAAF,401856873,2026-11-29T02:00:00+00:00,Arizona State Sun Devils,Arizona Wildcats,53.5,-112,-108,DraftKings,10,65.30,72.50,-11.80,-19.00,54.40,53.5,,,,,,,,,53.5,,,,,
 2026-11-28,NCAAF,401864548,2026-11-29T02:00:00+00:00,Nevada Wolf Pack,UNLV Rebels,44.5,-110,-110,DraftKings,10,57.90,57.50,-13.40,-13.00,46.28,44.5,,,,,,,,,44.5,,,,,
-2026-11-28,NCAAF,401856874,2026-11-29T02:30:00+00:00,Baylor Bears,Houston Cougars,56.5,-112,-108,DraftKings,3,44.67,49.00,11.83,7.50,54.05,56.5,,,,,,,,,56.5,,,,,
+2026-11-28,NCAAF,401856874,2026-11-29T02:30:00+00:00,Baylor Bears,Houston Cougars,57.5,-105,-115,DraftKings,3,44.67,49.00,12.83,8.50,54.05,56.5,,,,,,,,,56.5,,,,,
 2026-11-28,NCAAF,401860928,2026-11-29T02:30:00+00:00,Texas State Bobcats,Utah State Aggies,53.5,-110,-110,DraftKings,,,,,,53.36,53.5,,,,,,,,,53.5,,,,,
 2026-11-28,NCAAF,401860927,2026-11-29T03:00:00+00:00,Oregon State Beavers,Fresno State Bulldogs,59.5,-105,-115,DraftKings,3,63.33,63.00,-3.83,-3.50,64.26,59.5,,,,,,,,,59.5,,,,,
 2026-11-28,NCAAF,401864547,2026-11-29T04:00:00+00:00,Sacramento State Hornets,Hawai'i Rainbow Warriors,39.5,-112,-108,DraftKings,,,,,,41.09,39.5,,,,,,,,,39.5,,,,,
@@ -2300,8 +2300,8 @@ date,league,event_id,start_utc,away,home,line,over_price,under_price,book,h2h_ga
 2026-11-28,NCAAW,401918920,2026-11-28T21:00:00+00:00,Maryland Terrapins,Towson Tigers,138.5,-110,-110,DraftKings,5,162.00,158.00,-23.50,-19.50,139.13,138.5,,,,,,,,,138.5,,,,,
 2026-11-28,NCAAW,401912972,2026-11-28T21:30:00+00:00,NC State Wolfpack,LSU Tigers,152.5,-110,-110,DraftKings,,,,,,143.77,152.5,,,,,,,,,152.5,,,,,
 2026-11-28,NCAAW,401911741,2026-11-29T00:00:00+00:00,Duke Blue Devils,UConn Huskies,130.5,-110,-110,DraftKings,,,,,,130.56,130.5,,,,,,,,,130.5,,,,,
-2026-11-28,NHL,401892810,2026-11-28T21:00:00+00:00,Montreal Canadiens,Vegas Golden Knights,6.5,-110,-110,DraftKings,10,7.00,7.00,-0.50,-0.50,6.09,6.5,,,,,,,,,6.5,,,,,
-2026-11-28,NHL,401892811,2026-11-28T23:00:00+00:00,Tampa Bay Lightning,Florida Panthers,6.5,+110,-130,DraftKings,10,6.10,6.00,0.40,0.50,7.11,6.5,,,,,,,,,6.5,,,,,
+2026-11-28,NHL,401892810,2026-11-28T21:00:00+00:00,Montreal Canadiens,Vegas Golden Knights,6.5,-110,-110,DraftKings,10,7.00,7.00,-0.50,-0.50,6.09,6.5,,,,,,,,,6.5,,,,8,over
+2026-11-28,NHL,401892811,2026-11-28T23:00:00+00:00,Tampa Bay Lightning,Florida Panthers,6.5,+110,-130,DraftKings,10,6.10,6.00,0.40,0.50,7.11,6.5,,,,,,,,,6.5,,,,3,under
 2026-11-28,NHL,401892812,2026-11-29T00:00:00+00:00,Nashville Predators,Detroit Red Wings,5.5,-130,+110,DraftKings,10,5.30,5.50,0.20,0.00,5.74,5.5,,,,,,,,,5.5,,,,,
 2026-11-28,NHL,401892813,2026-11-29T00:00:00+00:00,Winnipeg Jets,New Jersey Devils,6.5,+105,-125,DraftKings,10,6.10,6.50,0.40,0.00,6.71,6.5,,,,,,,,,6.5,,,,,
 2026-11-28,NHL,401892814,2026-11-29T00:00:00+00:00,Calgary Flames,New York Rangers,5.5,-125,+105,DraftKings,10,4.80,4.50,0.70,1.00,5.86,5.5,,,,,,,,,5.5,,,,,
@@ -2312,4 +2312,4 @@ date,league,event_id,start_utc,away,home,line,over_price,under_price,book,h2h_ga
 2026-11-28,NHL,401892819,2026-11-29T01:00:00+00:00,Utah Mammoth,Dallas Stars,5.5,-130,+110,DraftKings,8,5.62,5.00,-0.12,0.50,6.06,5.5,,,,,,,,,5.5,,,,,
 2026-11-28,NHL,401892820,2026-11-29T02:00:00+00:00,San Jose Sharks,Colorado Avalanche,6.5,-108,-112,DraftKings,10,6.10,6.00,0.40,0.50,6.73,6.5,,,,,,,,,6.5,,,,,
 2026-11-28,NHL,401892821,2026-11-29T02:00:00+00:00,Anaheim Ducks,Los Angeles Kings,6.5,-105,-115,DraftKings,10,5.40,5.00,1.10,1.50,6.51,6.5,,,,,,,,,6.5,,,,,
-2026-11-28,NHL,401892822,2026-11-29T03:00:00+00:00,Edmonton Oilers,Seattle Kraken,6.5,-108,-112,DraftKings,10,6.30,6.00,0.20,0.50,6.35,6.5,,,,,,,,,6.5,,,,,
+2026-11-28,NHL,401892822,2026-11-29T03:00:00+00:00,Edmonton Oilers,Seattle Kraken,6.5,-102,-118,DraftKings,10,6.30,6.00,0.20,0.50,6.35,6.5,,,,,,,,,6.5,,,,,
