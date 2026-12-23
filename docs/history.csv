@@ -3656,86 +3656,113 @@ date,league,event_id,start_utc,away,home,line,over_price,under_price,book,h2h_ga
 2026-12-21,NHL,401892980,2026-12-22T00:00:00+00:00,Columbus Blue Jackets,Philadelphia Flyers,5.5,-130,+117,4 books,10,6.30,7.00,-0.80,-1.50,5.86,5.5,,,,,,,,,5.5,,,,7,over
 2026-12-21,NHL,401892981,2026-12-22T02:00:00+00:00,Utah Mammoth,Vancouver Canucks,6.5,-104,-110,9 books,7,5.86,5.00,0.64,1.50,6.62,6.5,,,,,,,,,6.5,,,,6,under
 2026-12-21,NHL,401892982,2026-12-22T03:00:00+00:00,Carolina Hurricanes,Vegas Golden Knights,6.5,+105,-125,Draft Kings,10,6.80,7.00,-0.30,-0.50,6.39,6.5,,,,,,,,,6.5,,,,5,under
-2026-12-22,NBA,401910169,2026-12-23T00:00:00+00:00,Toronto Raptors,Washington Wizards,221.5,-107,-113,DraftKings,10,229.40,229.00,-7.90,-7.50,225.61,221.5,,,,,,,,,221.5,,,,,
-2026-12-22,NBA,401910170,2026-12-23T01:00:00+00:00,Detroit Pistons,Oklahoma City Thunder,218.5,-110,-109,DraftKings,10,222.20,221.00,-3.70,-2.50,220.77,218.5,,,,,,,,,218.5,,,,,
-2026-12-22,NBA,401910171,2026-12-23T03:30:00+00:00,Dallas Mavericks,Golden State Warriors,221.5,-112,-108,DraftKings,10,233.50,232.50,-12.00,-11.00,226.75,227.5,,,,,,,,,227.5,,,,,
-2026-12-22,NCAAB,401925635,2026-12-22T20:00:00+00:00,Coppin State Eagles,James Madison Dukes,137.5,-112,-108,DraftKings,3,165.33,154.00,-27.83,-16.50,146.72,137.5,over,Strong,-112,137.5,2:09 PM,0.712,0.183,,137.5,,,,,
-2026-12-22,NCAAB,401921040,2026-12-22T20:00:00+00:00,Jackson State Tigers,Louisiana Tech Bulldogs,133.5,-105,-115,DraftKings,3,133.33,138.00,0.17,-4.50,139.45,133.5,,,,,,,,,133.5,,,,,
-2026-12-22,NCAAB,401909769,2026-12-22T20:00:00+00:00,North Dakota Fighting Hawks,Colorado Buffaloes,151.5,-112,-107,DraftKings,,,,,,149.94,151.5,,,,,,,,,151.5,,,,,
-2026-12-22,NCAAB,401926139,2026-12-22T21:00:00+00:00,UC Riverside Highlanders,UCLA Bruins,152.5,-112,-108,DraftKings,,,,,,155.25,152.5,,,,,,,,,152.5,,,,,
-2026-12-22,NCAAB,401929376,2026-12-22T21:00:00+00:00,Southern Miss Golden Eagles,Ole Miss Rebels,146.5,-113,-107,DraftKings,3,140.67,138.00,5.83,8.50,155.62,146.5,,,,,,,,,146.5,,,,,
-2026-12-22,NCAAB,401925844,2026-12-22T21:00:00+00:00,Maryland Eastern Shore Hawks,Liberty Flames,130.5,-111,-109,DraftKings,3,144.33,138.00,-13.83,-7.50,140.46,130.5,,,,,,,,,130.5,,,,,
-2026-12-22,NCAAB,401921823,2026-12-22T21:00:00+00:00,North Carolina Central Eagles,South Carolina Gamecocks,136.5,-114,-106,DraftKings,,,,,,140.44,136.5,,,,,,,,,136.5,,,,,
-2026-12-22,NCAAB,401917584,2026-12-22T21:00:00+00:00,Cal State Bakersfield Roadrunners,San Diego Toreros,144.5,-105,-115,DraftKings,,,,,,147.25,144.5,,,,,,,,,144.5,,,,,
-2026-12-22,NCAAB,401916323,2026-12-22T21:00:00+00:00,Mississippi Valley State Delta Devils,Ohio State Buckeyes,152.5,-110,-110,DraftKings,,,,,,150.46,152.5,,,,,,,,,152.5,,,,,
-2026-12-22,NCAAB,401911317,2026-12-22T21:00:00+00:00,Stony Brook Seawolves,Brown Bears,136.5,-116,-104,DraftKings,4,133.00,132.50,3.50,4.00,140.47,136.5,,,,,,,,,136.5,,,,,
-2026-12-22,NCAAB,401909736,2026-12-22T21:00:00+00:00,Presbyterian Blue Hose,Wake Forest Demon Deacons,147.5,-110,-110,DraftKings,,,,,,153.64,147.5,,,,,,,,,147.5,,,,,
-2026-12-22,NCAAB,401909724,2026-12-22T21:00:00+00:00,Binghamton Bearcats,Syracuse Orange,142.5,-111,-109,DraftKings,,,,,,144.68,142.5,,,,,,,,,142.5,,,,,
-2026-12-22,NCAAB,401917587,2026-12-22T22:00:00+00:00,Portland Pilots,Long Beach State Beach,145.5,-107,-113,DraftKings,3,147.00,151.00,-1.50,-5.50,148.29,145.5,,,,,,,,,145.5,,,,,
-2026-12-22,NCAAB,401921813,2026-12-22T23:00:00+00:00,Louisiana Ragin' Cajuns,LSU Tigers,139.5,-107,-113,DraftKings,,,,,,147.56,139.5,,,,,,,,,139.5,,,,,
-2026-12-22,NCAAB,401925759,2026-12-22T23:00:00+00:00,Oakland Golden Grizzlies,Michigan State Spartans,144.5,-106,-114,DraftKings,6,152.33,145.00,-7.83,-0.50,154.58,144.5,,,,,,,,,144.5,,,,,
-2026-12-22,NCAAB,401909794,2026-12-22T23:00:00+00:00,Indiana State Sycamores,Kansas Jayhawks,154.5,-110,-109,DraftKings,,,,,,149.27,154.5,,,,,,,,,154.5,,,,,
-2026-12-22,NCAAB,401925903,2026-12-22T23:00:00+00:00,Norfolk State Spartans,Drexel Dragons,138.5,-112,-108,DraftKings,,,,,,144.27,138.5,,,,,,,,,138.5,,,,,
-2026-12-22,NCAAB,401921164,2026-12-22T23:00:00+00:00,North Carolina A&T Aggies,Charlotte 49ers,144.5,-107,-113,DraftKings,,,,,,143.71,144.5,,,,,,,,,144.5,,,,,
-2026-12-22,NCAAB,401919814,2026-12-22T23:00:00+00:00,Long Island University Sharks,San Diego State Aztecs,144.5,-104,-116,DraftKings,,,,,,144.44,144.5,,,,,,,,,144.5,,,,,
-2026-12-22,NCAAB,401918063,2026-12-22T23:00:00+00:00,Northeastern Huskies,California Golden Bears,153.5,-111,-109,DraftKings,,,,,,153.27,153.5,,,,,,,,,153.5,,,,,
-2026-12-22,NCAAB,401917588,2026-12-22T23:00:00+00:00,Wyoming Cowboys,Loyola Marymount Lions,142.5,-108,-112,DraftKings,,,,,,142.68,142.5,,,,,,,,,142.5,,,,,
-2026-12-22,NCAAB,401912219,2026-12-22T23:00:00+00:00,American University Eagles,Pennsylvania Quakers,150.5,-107,-113,DraftKings,,,,,,146.98,150.5,,,,,,,,,150.5,,,,,
-2026-12-22,NCAAB,401911833,2026-12-22T23:00:00+00:00,Western Carolina Catamounts,Wofford Terriers,151.5,-109,-111,DraftKings,10,151.60,147.50,-0.10,4.00,155.61,151.5,,,,,,,,,151.5,,,,,
-2026-12-22,NCAAB,401911062,2026-12-22T23:00:00+00:00,Buffalo Bulls,Rhode Island Rams,142.5,-116,-104,DraftKings,,,,,,146.84,142.5,,,,,,,,,142.5,,,,,
-2026-12-22,NCAAB,401909704,2026-12-22T23:00:00+00:00,Bethune-Cookman Wildcats,Florida State Seminoles,157.5,-111,-109,DraftKings,,,,,,152.55,157.5,,,,,,,,,157.5,,,,,
-2026-12-22,NCAAB,401920575,2026-12-22T23:30:00+00:00,Providence Friars,Villanova Wildcats,144.5,-115,-105,DraftKings,10,147.90,149.00,-3.40,-4.50,141.43,144.5,,,,,,,,,144.5,,,,,
-2026-12-22,NCAAB,401916295,2026-12-23T00:00:00+00:00,Fairleigh Dickinson Knights,Indiana Hoosiers,149.5,-106,-114,DraftKings,,,,,,149.83,149.5,,,,,,,,,149.5,,,,,
-2026-12-22,NCAAB,401928355,2026-12-23T00:00:00+00:00,UC Santa Barbara Gauchos,Fresno State Bulldogs,144.5,-110,-110,DraftKings,3,142.00,134.00,2.50,10.50,150.51,144.5,,,,,,,,,144.5,,,,,
-2026-12-22,NCAAB,401924740,2026-12-23T00:00:00+00:00,Temple Owls,Princeton Tigers,146.5,-111,-109,DraftKings,,,,,,151.85,146.5,,,,,,,,,146.5,,,,,
-2026-12-22,NCAAB,401922519,2026-12-23T00:00:00+00:00,Southern Illinois Salukis,Drake Bulldogs,147.5,-107,-113,DraftKings,10,134.30,132.00,13.20,15.50,158.51,147.5,,,,,,,,,147.5,,,,,
-2026-12-22,NCAAB,401921751,2026-12-23T00:00:00+00:00,Marist Red Foxes,Cincinnati Bearcats,133.5,-105,-115,DraftKings,,,,,,131.83,133.5,,,,,,,,,133.5,,,,,
-2026-12-22,NCAAB,401921147,2026-12-23T00:00:00+00:00,Elon Phoenix,Radford Highlanders,143.5,-107,-113,DraftKings,,,,,,152.37,143.5,,,,,,,,,143.5,,,,,
-2026-12-22,NCAAB,401920314,2026-12-23T00:00:00+00:00,Longwood Lancers,Georgia Tech Yellow Jackets,165.5,-114,-106,DraftKings,,,,,,159.35,165.5,,,,,,,,,165.5,,,,,
-2026-12-22,NCAAB,401920208,2026-12-23T00:00:00+00:00,Morgan State Bears,VCU Rams,153.5,-108,-112,DraftKings,,,,,,146.13,153.5,,,,,,,,,153.5,,,,,
-2026-12-22,NCAAB,401920082,2026-12-23T00:00:00+00:00,Bryant Bulldogs,George Mason Patriots,133.5,-104,-116,DraftKings,,,,,,135.71,133.5,,,,,,,,,133.5,,,,,
-2026-12-22,NCAAB,401919000,2026-12-23T00:00:00+00:00,South Florida Bulls,Charleston Cougars,172.5,-109,-110,DraftKings,,,,,,162.86,172.5,,,,,,,,,172.5,,,,,
-2026-12-22,NCAAB,401917179,2026-12-23T00:00:00+00:00,Saint Joseph's Hawks,Penn State Nittany Lions,147.5,-115,-105,DraftKings,,,,,,146.81,147.5,,,,,,,,,147.5,,,,,
-2026-12-22,NCAAB,401911832,2026-12-23T00:00:00+00:00,Samford Bulldogs,Chattanooga Mocs,150.5,-105,-115,DraftKings,10,148.30,147.00,2.20,3.50,155.45,150.5,,,,,,,,,150.5,,,,,
-2026-12-22,NCAAB,401911830,2026-12-23T00:00:00+00:00,Furman Paladins,East Tennessee State Buccaneers,147.5,-112,-108,DraftKings,10,143.10,144.50,4.40,3.00,150.25,147.5,,,,,,,,,147.5,,,,,
-2026-12-22,NCAAB,401911064,2026-12-23T00:00:00+00:00,Wright State Raiders,Miami (OH) RedHawks,159.5,-112,-108,DraftKings,5,153.60,159.00,5.90,0.50,154.66,159.5,,,,,,,,,159.5,,,,,
-2026-12-22,NCAAB,401911063,2026-12-23T00:00:00+00:00,Central Michigan Chippewas,Arkansas Razorbacks,155.5,-107,-114,DraftKings,,,,,,151.94,155.5,,,,,,,,,155.5,,,,,
-2026-12-22,NCAAB,401909561,2026-12-23T00:00:00+00:00,Stonehill Skyhawks,Boston College Eagles,131.5,-112,-108,DraftKings,,,,,,133.13,131.5,,,,,,,,,131.5,,,,,
-2026-12-22,NCAAB,401911831,2026-12-23T00:30:00+00:00,Mercer Bears,Tennessee Tech Golden Eagles,178.5,-113,-107,DraftKings,,,,,,172.10,178.5,,,,,,,,,178.5,,,,,
-2026-12-22,NCAAB,401911478,2026-12-23T00:30:00+00:00,UC San Diego Tritons,San José State Spartans,150.5,-108,-112,DraftKings,,,,,,155.38,150.5,,,,,,,,,150.5,,,,,
-2026-12-22,NCAAB,401920898,2026-12-23T01:00:00+00:00,Purdue Fort Wayne Mastodons,Wisconsin Badgers,142.5,-111,-109,DraftKings,,,,,,143.91,142.5,,,,,,,,,142.5,,,,,
-2026-12-22,NCAAB,401920854,2026-12-23T01:00:00+00:00,St. Thomas Tommies,Stanford Cardinal,143.5,-116,-105,DraftKings,,,,,,146.34,143.5,,,,,,,,,143.5,,,,,
-2026-12-22,NCAAB,401919742,2026-12-23T01:00:00+00:00,Chicago State Cougars,Missouri Tigers,142.5,-110,-110,DraftKings,,,,,,147.05,142.5,,,,,,,,,142.5,,,,,
-2026-12-22,NCAAB,401919054,2026-12-23T01:00:00+00:00,Houston Christian Huskies,TCU Horned Frogs,148.5,-109,-111,DraftKings,,,,,,154.56,148.5,,,,,,,,,148.5,,,,,
-2026-12-22,NCAAB,401918990,2026-12-23T01:00:00+00:00,Little Rock Trojans,Memphis Tigers,163.5,-110,-110,DraftKings,,,,,,159.57,163.5,,,,,,,,,163.5,,,,,
-2026-12-22,NCAAB,401911354,2026-12-23T01:00:00+00:00,UMBC Retrievers,Grand Canyon Lopes,151.5,-106,-114,DraftKings,,,,,,147.29,151.5,,,,,,,,,151.5,,,,,
-2026-12-22,NCAAB,401909511,2026-12-23T01:00:00+00:00,Canisius Golden Griffins,DePaul Blue Demons,140.5,-112,-108,DraftKings,,,,,,142.83,140.5,,,,,,,,,140.5,,,,,
-2026-12-22,NCAAB,401920804,2026-12-23T01:30:00+00:00,Lehigh Mountain Hawks,Auburn Tigers,148.5,-109,-111,DraftKings,,,,,,149.86,149.5,,,,,,,,,149.5,,,,,
-2026-12-22,NCAAB,401920574,2026-12-23T01:30:00+00:00,Creighton Bluejays,Xavier Musketeers,158.5,-106,-114,DraftKings,10,156.90,153.00,1.60,5.50,158.89,160.5,,,,,,,,,160.5,,,,,
-2026-12-22,NCAAB,401906813,2026-12-23T01:30:00+00:00,Oklahoma Sooners,SMU Mustangs,145.5,-113,-107,DraftKings,,,,,,150.88,145.5,,,,,,,,,145.5,,,,,
-2026-12-22,NCAAB,401922520,2026-12-23T02:00:00+00:00,Evansville Purple Aces,Valparaiso Beacons,148.5,-111,-109,DraftKings,10,144.20,145.50,4.30,3.00,147.64,149.5,,,,,,,,,149.5,,,,,
-2026-12-22,NCAAB,401921762,2026-12-23T02:00:00+00:00,Southern Utah Thunderbirds,Utah Utes,147.5,-110,-109,DraftKings,,,,,,149.64,147.5,,,,,,,,,147.5,,,,,
-2026-12-22,NCAAB,401921745,2026-12-23T02:00:00+00:00,La Salle Explorers,BYU Cougars,162.5,-115,-105,DraftKings,,,,,,153.29,160.5,,,,,,,,,160.5,,,,,
-2026-12-22,NCAAB,401917585,2026-12-23T02:00:00+00:00,Harvard Crimson,Saint Mary's Gaels,140.5,-116,-104,DraftKings,,,,,,145.49,140.5,,,,,,,,,140.5,,,,,
-2026-12-22,NCAAB,401926775,2026-12-23T03:00:00+00:00,Western Michigan Broncos,USC Trojans,148.5,-109,-111,DraftKings,,,,,,145.70,148.5,,,,,,,,,148.5,,,,,
-2026-12-22,NCAAB,401920725,2026-12-23T03:00:00+00:00,Washington State Cougars,Eastern Washington Eagles,149.5,-107,-113,DraftKings,7,150.14,147.00,-0.64,2.50,157.53,150.5,,,,,,,,,150.5,,,,,
-2026-12-22,NCAAB,401920303,2026-12-23T03:00:00+00:00,North Dakota State Bison,Cal State Northridge Matadors,165.5,-109,-111,DraftKings,,,,,,168.92,165.5,,,,,,,,,165.5,,,,,
-2026-12-22,NCAAB,401920127,2026-12-23T03:00:00+00:00,Cal Poly Mustangs,UNLV Rebels,166.5,-112,-108,DraftKings,,,,,,157.25,164.5,,,,,,,,,164.5,,,,,
-2026-12-22,NCAAB,401917586,2026-12-23T03:00:00+00:00,Pacific Tigers,Sacramento State Hornets,146.5,-109,-110,DraftKings,,,,,,141.29,145.5,,,,,,,,,145.5,,,,,
-2026-12-22,NCAAB,401911529,2026-12-23T03:00:00+00:00,UC Davis Aggies,Seattle U Redhawks,141.5,-111,-109,DraftKings,,,,,,145.19,141.5,,,,,,,,,141.5,,,,,
-2026-12-22,NCAAB,401925666,2026-12-23T04:59:00+00:00,Alabama State Hornets,Hawai'i Rainbow Warriors,135.5,-113,-107,DraftKings,,,,,,145.74,136.5,,,,,,,,,136.5,,,,,
-2026-12-22,NCAAF,401874410,2026-12-22T22:00:00+00:00,Toledo Rockets,Georgia Southern Eagles,50.5,-118,-102,DraftKings,,,,,,48.61,50.5,,,,,,,,,50.5,,,,,
-2026-12-22,NCAAF,401874411,2026-12-23T01:30:00+00:00,Arizona State Sun Devils,Washington Huskies,46.5,-115,-105,DraftKings,8,47.12,45.50,-0.62,1.00,52.48,47.5,,,,,,,,,47.5,,,,,
-2026-12-22,NCAAW,401906072,2026-12-22T20:00:00+00:00,Southern Utah Thunderbirds,California Golden Bears,140.5,-110,-110,DraftKings,,,,,,132.97,140.5,,,,,,,,,140.5,,,,,
-2026-12-22,NCAAW,401923022,2026-12-22T23:00:00+00:00,Butler Bulldogs,Creighton Bluejays,132.5,-108,-112,DraftKings,10,131.50,131.50,1.00,1.00,129.26,132.5,,,,,,,,,132.5,,,,,
-2026-12-22,NHL,401892983,2026-12-23T00:00:00+00:00,St. Louis Blues,Tampa Bay Lightning,5.5,-125,+105,DraftKings,10,5.90,5.50,-0.40,0.00,6.34,5.5,,,,,,,,,5.5,,,,,
-2026-12-22,NHL,401892984,2026-12-23T00:00:00+00:00,Boston Bruins,New York Islanders,6.5,+105,-125,DraftKings,10,6.90,7.00,-0.40,-0.50,6.16,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892985,2026-12-23T00:00:00+00:00,New Jersey Devils,New York Rangers,6.5,-105,-115,DraftKings,10,6.70,5.50,-0.20,1.00,7.13,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892986,2026-12-23T00:00:00+00:00,Buffalo Sabres,Pittsburgh Penguins,6.5,-125,+105,DraftKings,10,6.90,6.50,-0.40,0.00,6.69,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892987,2026-12-23T00:00:00+00:00,Montreal Canadiens,Columbus Blue Jackets,6.5,+114,-135,DraftKings,10,6.20,7.00,0.30,-0.50,6.10,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892988,2026-12-23T00:00:00+00:00,Toronto Maple Leafs,Detroit Red Wings,5.5,-118,-102,DraftKings,10,6.10,6.00,-0.60,-0.50,6.01,5.5,,,,,,,,,5.5,,,,,
-2026-12-22,NHL,401892989,2026-12-23T01:00:00+00:00,Winnipeg Jets,Nashville Predators,6.5,+114,-135,DraftKings,10,5.50,5.50,1.00,1.00,6.39,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892990,2026-12-23T01:00:00+00:00,Calgary Flames,Dallas Stars,5.5,-115,-105,DraftKings,10,7.50,7.00,-2.00,-1.50,5.87,5.5,,,,,,,,,5.5,,,,,
-2026-12-22,NHL,401892991,2026-12-23T01:00:00+00:00,Los Angeles Kings,Minnesota Wild,6.5,+114,-135,DraftKings,10,6.50,6.00,0.00,0.50,6.23,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892993,2026-12-23T02:30:00+00:00,Vegas Golden Knights,Anaheim Ducks,6.5,-125,+105,DraftKings,10,6.20,7.00,0.30,-0.50,6.95,6.5,,,,,,,,,6.5,,,,,
-2026-12-22,NHL,401892992,2026-12-23T02:40:00+00:00,San Jose Sharks,Seattle Kraken,6.5,-142,+120,DraftKings,10,7.10,6.50,-0.60,0.00,7.04,6.5,,,,,,,,,6.5,,,,,
+2026-12-22,NBA,401910169,2026-12-23T00:00:00+00:00,Toronto Raptors,Washington Wizards,221.5,-107,-113,DraftKings,10,229.40,229.00,-7.90,-7.50,225.61,221.5,,,,,,,,,221.5,,,,211,under
+2026-12-22,NBA,401910170,2026-12-23T01:00:00+00:00,Detroit Pistons,Oklahoma City Thunder,218.5,-110,-109,DraftKings,10,222.20,221.00,-3.70,-2.50,220.77,218.5,,,,,,,,,218.5,,,,244,over
+2026-12-22,NBA,401910171,2026-12-23T03:30:00+00:00,Dallas Mavericks,Golden State Warriors,221.5,-112,-108,DraftKings,10,233.50,232.50,-12.00,-11.00,226.75,227.5,,,,,,,,,227.5,,,,246,over
+2026-12-22,NCAAB,401925635,2026-12-22T20:00:00+00:00,Coppin State Eagles,James Madison Dukes,137.5,-112,-108,DraftKings,3,165.33,154.00,-27.83,-16.50,146.72,137.5,over,Strong,-112,137.5,2:09 PM,0.712,0.183,under,137.5,,,,127,under
+2026-12-22,NCAAB,401921040,2026-12-22T20:00:00+00:00,Jackson State Tigers,Louisiana Tech Bulldogs,133.5,-105,-115,DraftKings,3,133.33,138.00,0.17,-4.50,139.45,133.5,,,,,,,,,133.5,,,,117,under
+2026-12-22,NCAAB,401909769,2026-12-22T20:00:00+00:00,North Dakota Fighting Hawks,Colorado Buffaloes,151.5,-112,-107,DraftKings,,,,,,149.94,151.5,,,,,,,,,151.5,,,,164,over
+2026-12-22,NCAAB,401926139,2026-12-22T21:00:00+00:00,UC Riverside Highlanders,UCLA Bruins,152.5,-112,-108,DraftKings,,,,,,155.25,152.5,,,,,,,,,152.5,,,,132,under
+2026-12-22,NCAAB,401929376,2026-12-22T21:00:00+00:00,Southern Miss Golden Eagles,Ole Miss Rebels,146.5,-113,-107,DraftKings,3,140.67,138.00,5.83,8.50,155.62,146.5,,,,,,,,,146.5,,,,141,under
+2026-12-22,NCAAB,401925844,2026-12-22T21:00:00+00:00,Maryland Eastern Shore Hawks,Liberty Flames,130.5,-111,-109,DraftKings,3,144.33,138.00,-13.83,-7.50,140.46,130.5,,,,,,,,,130.5,,,,147,over
+2026-12-22,NCAAB,401921823,2026-12-22T21:00:00+00:00,North Carolina Central Eagles,South Carolina Gamecocks,136.5,-114,-106,DraftKings,,,,,,140.44,136.5,,,,,,,,,136.5,,,,160,over
+2026-12-22,NCAAB,401917584,2026-12-22T21:00:00+00:00,Cal State Bakersfield Roadrunners,San Diego Toreros,144.5,-105,-115,DraftKings,,,,,,147.25,144.5,,,,,,,,,144.5,,,,148,over
+2026-12-22,NCAAB,401916323,2026-12-22T21:00:00+00:00,Mississippi Valley State Delta Devils,Ohio State Buckeyes,152.5,-110,-110,DraftKings,,,,,,150.46,152.5,,,,,,,,,152.5,,,,129,under
+2026-12-22,NCAAB,401911317,2026-12-22T21:00:00+00:00,Stony Brook Seawolves,Brown Bears,136.5,-116,-104,DraftKings,4,133.00,132.50,3.50,4.00,140.47,136.5,,,,,,,,,136.5,,,,149,over
+2026-12-22,NCAAB,401909736,2026-12-22T21:00:00+00:00,Presbyterian Blue Hose,Wake Forest Demon Deacons,147.5,-110,-110,DraftKings,,,,,,153.64,147.5,,,,,,,,,147.5,,,,170,over
+2026-12-22,NCAAB,401909724,2026-12-22T21:00:00+00:00,Binghamton Bearcats,Syracuse Orange,142.5,-111,-109,DraftKings,,,,,,144.68,142.5,,,,,,,,,142.5,,,,136,under
+2026-12-22,NCAAB,401917587,2026-12-22T22:00:00+00:00,Portland Pilots,Long Beach State Beach,145.5,-107,-113,DraftKings,3,147.00,151.00,-1.50,-5.50,148.29,145.5,,,,,,,,,145.5,,,,158,over
+2026-12-22,NCAAB,401921813,2026-12-22T23:00:00+00:00,Louisiana Ragin' Cajuns,LSU Tigers,139.5,-107,-113,DraftKings,,,,,,147.56,139.5,,,,,,,,,139.5,,,,149,over
+2026-12-22,NCAAB,401925759,2026-12-22T23:00:00+00:00,Oakland Golden Grizzlies,Michigan State Spartans,144.5,-106,-114,DraftKings,6,152.33,145.00,-7.83,-0.50,154.58,144.5,,,,,,,,,144.5,,,,157,over
+2026-12-22,NCAAB,401909794,2026-12-22T23:00:00+00:00,Indiana State Sycamores,Kansas Jayhawks,154.5,-110,-109,DraftKings,,,,,,149.27,154.5,,,,,,,,,154.5,,,,152,under
+2026-12-22,NCAAB,401925903,2026-12-22T23:00:00+00:00,Norfolk State Spartans,Drexel Dragons,138.5,-112,-108,DraftKings,,,,,,144.27,138.5,,,,,,,,,138.5,,,,150,over
+2026-12-22,NCAAB,401921164,2026-12-22T23:00:00+00:00,North Carolina A&T Aggies,Charlotte 49ers,144.5,-107,-113,DraftKings,,,,,,143.71,144.5,,,,,,,,,144.5,,,,159,over
+2026-12-22,NCAAB,401919814,2026-12-22T23:00:00+00:00,Long Island University Sharks,San Diego State Aztecs,144.5,-104,-116,DraftKings,,,,,,144.44,144.5,,,,,,,,,144.5,,,,135,under
+2026-12-22,NCAAB,401918063,2026-12-22T23:00:00+00:00,Northeastern Huskies,California Golden Bears,153.5,-111,-109,DraftKings,,,,,,153.27,153.5,,,,,,,,,153.5,,,,130,under
+2026-12-22,NCAAB,401917588,2026-12-22T23:00:00+00:00,Wyoming Cowboys,Loyola Marymount Lions,142.5,-108,-112,DraftKings,,,,,,142.68,142.5,,,,,,,,,142.5,,,,138,under
+2026-12-22,NCAAB,401912219,2026-12-22T23:00:00+00:00,American University Eagles,Pennsylvania Quakers,150.5,-107,-113,DraftKings,,,,,,146.98,150.5,,,,,,,,,150.5,,,,130,under
+2026-12-22,NCAAB,401911833,2026-12-22T23:00:00+00:00,Western Carolina Catamounts,Wofford Terriers,151.5,-109,-111,DraftKings,10,151.60,147.50,-0.10,4.00,155.61,151.5,,,,,,,,,151.5,,,,156,over
+2026-12-22,NCAAB,401911062,2026-12-22T23:00:00+00:00,Buffalo Bulls,Rhode Island Rams,142.5,-116,-104,DraftKings,,,,,,146.84,142.5,,,,,,,,,142.5,,,,126,under
+2026-12-22,NCAAB,401909704,2026-12-22T23:00:00+00:00,Bethune-Cookman Wildcats,Florida State Seminoles,157.5,-111,-109,DraftKings,,,,,,152.55,157.5,,,,,,,,,157.5,,,,149,under
+2026-12-22,NCAAB,401920575,2026-12-22T23:30:00+00:00,Providence Friars,Villanova Wildcats,144.5,-115,-105,DraftKings,10,147.90,149.00,-3.40,-4.50,141.43,144.5,,,,,,,,,144.5,,,,137,under
+2026-12-22,NCAAB,401916295,2026-12-23T00:00:00+00:00,Fairleigh Dickinson Knights,Indiana Hoosiers,149.5,-106,-114,DraftKings,,,,,,149.83,149.5,,,,,,,,,149.5,,,,153,over
+2026-12-22,NCAAB,401928355,2026-12-23T00:00:00+00:00,UC Santa Barbara Gauchos,Fresno State Bulldogs,144.5,-110,-110,DraftKings,3,142.00,134.00,2.50,10.50,150.51,144.5,,,,,,,,,144.5,,,,124,under
+2026-12-22,NCAAB,401924740,2026-12-23T00:00:00+00:00,Temple Owls,Princeton Tigers,146.5,-111,-109,DraftKings,,,,,,151.85,146.5,,,,,,,,,146.5,,,,145,under
+2026-12-22,NCAAB,401922519,2026-12-23T00:00:00+00:00,Southern Illinois Salukis,Drake Bulldogs,147.5,-107,-113,DraftKings,10,134.30,132.00,13.20,15.50,158.51,147.5,,,,,,,,,147.5,,,,149,over
+2026-12-22,NCAAB,401921751,2026-12-23T00:00:00+00:00,Marist Red Foxes,Cincinnati Bearcats,133.5,-105,-115,DraftKings,,,,,,131.83,133.5,,,,,,,,,133.5,,,,128,under
+2026-12-22,NCAAB,401921147,2026-12-23T00:00:00+00:00,Elon Phoenix,Radford Highlanders,143.5,-107,-113,DraftKings,,,,,,152.37,143.5,,,,,,,,,143.5,,,,150,over
+2026-12-22,NCAAB,401920314,2026-12-23T00:00:00+00:00,Longwood Lancers,Georgia Tech Yellow Jackets,165.5,-114,-106,DraftKings,,,,,,159.35,165.5,,,,,,,,,165.5,,,,158,under
+2026-12-22,NCAAB,401920208,2026-12-23T00:00:00+00:00,Morgan State Bears,VCU Rams,153.5,-108,-112,DraftKings,,,,,,146.13,153.5,,,,,,,,,153.5,,,,171,over
+2026-12-22,NCAAB,401920082,2026-12-23T00:00:00+00:00,Bryant Bulldogs,George Mason Patriots,133.5,-104,-116,DraftKings,,,,,,135.71,133.5,,,,,,,,,133.5,,,,140,over
+2026-12-22,NCAAB,401919000,2026-12-23T00:00:00+00:00,South Florida Bulls,Charleston Cougars,172.5,-109,-110,DraftKings,,,,,,162.86,172.5,,,,,,,,,172.5,,,,167,under
+2026-12-22,NCAAB,401917179,2026-12-23T00:00:00+00:00,Saint Joseph's Hawks,Penn State Nittany Lions,147.5,-115,-105,DraftKings,,,,,,146.81,147.5,,,,,,,,,147.5,,,,121,under
+2026-12-22,NCAAB,401911832,2026-12-23T00:00:00+00:00,Samford Bulldogs,Chattanooga Mocs,150.5,-105,-115,DraftKings,10,148.30,147.00,2.20,3.50,155.45,150.5,,,,,,,,,150.5,,,,152,over
+2026-12-22,NCAAB,401911830,2026-12-23T00:00:00+00:00,Furman Paladins,East Tennessee State Buccaneers,147.5,-112,-108,DraftKings,10,143.10,144.50,4.40,3.00,150.25,147.5,,,,,,,,,147.5,,,,170,over
+2026-12-22,NCAAB,401911064,2026-12-23T00:00:00+00:00,Wright State Raiders,Miami (OH) RedHawks,159.5,-112,-108,DraftKings,5,153.60,159.00,5.90,0.50,154.66,159.5,,,,,,,,,159.5,,,,131,under
+2026-12-22,NCAAB,401911063,2026-12-23T00:00:00+00:00,Central Michigan Chippewas,Arkansas Razorbacks,155.5,-107,-114,DraftKings,,,,,,151.94,155.5,,,,,,,,,155.5,,,,145,under
+2026-12-22,NCAAB,401909561,2026-12-23T00:00:00+00:00,Stonehill Skyhawks,Boston College Eagles,131.5,-112,-108,DraftKings,,,,,,133.13,131.5,,,,,,,,,131.5,,,,112,under
+2026-12-22,NCAAB,401911831,2026-12-23T00:30:00+00:00,Mercer Bears,Tennessee Tech Golden Eagles,178.5,-113,-107,DraftKings,,,,,,172.10,178.5,,,,,,,,,178.5,,,,181,over
+2026-12-22,NCAAB,401911478,2026-12-23T00:30:00+00:00,UC San Diego Tritons,San José State Spartans,150.5,-108,-112,DraftKings,,,,,,155.38,150.5,,,,,,,,,150.5,,,,150,under
+2026-12-22,NCAAB,401920898,2026-12-23T01:00:00+00:00,Purdue Fort Wayne Mastodons,Wisconsin Badgers,142.5,-111,-109,DraftKings,,,,,,143.91,142.5,,,,,,,,,142.5,,,,111,under
+2026-12-22,NCAAB,401920854,2026-12-23T01:00:00+00:00,St. Thomas Tommies,Stanford Cardinal,143.5,-116,-105,DraftKings,,,,,,146.34,143.5,,,,,,,,,143.5,,,,131,under
+2026-12-22,NCAAB,401919742,2026-12-23T01:00:00+00:00,Chicago State Cougars,Missouri Tigers,142.5,-110,-110,DraftKings,,,,,,147.05,142.5,,,,,,,,,142.5,,,,119,under
+2026-12-22,NCAAB,401919054,2026-12-23T01:00:00+00:00,Houston Christian Huskies,TCU Horned Frogs,148.5,-109,-111,DraftKings,,,,,,154.56,148.5,,,,,,,,,148.5,,,,178,over
+2026-12-22,NCAAB,401918990,2026-12-23T01:00:00+00:00,Little Rock Trojans,Memphis Tigers,163.5,-110,-110,DraftKings,,,,,,159.57,163.5,,,,,,,,,163.5,,,,169,over
+2026-12-22,NCAAB,401911354,2026-12-23T01:00:00+00:00,UMBC Retrievers,Grand Canyon Lopes,151.5,-106,-114,DraftKings,,,,,,147.29,151.5,,,,,,,,,151.5,,,,148,under
+2026-12-22,NCAAB,401909511,2026-12-23T01:00:00+00:00,Canisius Golden Griffins,DePaul Blue Demons,140.5,-112,-108,DraftKings,,,,,,142.83,140.5,,,,,,,,,140.5,,,,125,under
+2026-12-22,NCAAB,401920804,2026-12-23T01:30:00+00:00,Lehigh Mountain Hawks,Auburn Tigers,148.5,-109,-111,DraftKings,,,,,,149.86,149.5,,,,,,,,,149.5,,,,149,over
+2026-12-22,NCAAB,401920574,2026-12-23T01:30:00+00:00,Creighton Bluejays,Xavier Musketeers,158.5,-106,-114,DraftKings,10,156.90,153.00,1.60,5.50,158.89,160.5,,,,,,,,,160.5,,,,136,under
+2026-12-22,NCAAB,401906813,2026-12-23T01:30:00+00:00,Oklahoma Sooners,SMU Mustangs,145.5,-113,-107,DraftKings,,,,,,150.88,145.5,,,,,,,,,145.5,,,,124,under
+2026-12-22,NCAAB,401922520,2026-12-23T02:00:00+00:00,Evansville Purple Aces,Valparaiso Beacons,148.5,-111,-109,DraftKings,10,144.20,145.50,4.30,3.00,147.64,149.5,,,,,,,,,149.5,,,,157,over
+2026-12-22,NCAAB,401921762,2026-12-23T02:00:00+00:00,Southern Utah Thunderbirds,Utah Utes,147.5,-110,-109,DraftKings,,,,,,149.64,147.5,,,,,,,,,147.5,,,,126,under
+2026-12-22,NCAAB,401921745,2026-12-23T02:00:00+00:00,La Salle Explorers,BYU Cougars,162.5,-115,-105,DraftKings,,,,,,153.29,160.5,,,,,,,,,160.5,,,,127,under
+2026-12-22,NCAAB,401917585,2026-12-23T02:00:00+00:00,Harvard Crimson,Saint Mary's Gaels,140.5,-116,-104,DraftKings,,,,,,145.49,140.5,,,,,,,,,140.5,,,,159,over
+2026-12-22,NCAAB,401926775,2026-12-23T03:00:00+00:00,Western Michigan Broncos,USC Trojans,148.5,-109,-111,DraftKings,,,,,,145.70,148.5,,,,,,,,,148.5,,,,144,under
+2026-12-22,NCAAB,401920725,2026-12-23T03:00:00+00:00,Washington State Cougars,Eastern Washington Eagles,149.5,-107,-113,DraftKings,7,150.14,147.00,-0.64,2.50,157.53,150.5,,,,,,,,,150.5,,,,124,under
+2026-12-22,NCAAB,401920303,2026-12-23T03:00:00+00:00,North Dakota State Bison,Cal State Northridge Matadors,165.5,-109,-111,DraftKings,,,,,,168.92,165.5,,,,,,,,,165.5,,,,164,under
+2026-12-22,NCAAB,401920127,2026-12-23T03:00:00+00:00,Cal Poly Mustangs,UNLV Rebels,166.5,-112,-108,DraftKings,,,,,,157.25,164.5,,,,,,,,,164.5,,,,181,over
+2026-12-22,NCAAB,401917586,2026-12-23T03:00:00+00:00,Pacific Tigers,Sacramento State Hornets,146.5,-109,-110,DraftKings,,,,,,141.29,145.5,,,,,,,,,145.5,,,,158,over
+2026-12-22,NCAAB,401911529,2026-12-23T03:00:00+00:00,UC Davis Aggies,Seattle U Redhawks,141.5,-111,-109,DraftKings,,,,,,145.19,141.5,,,,,,,,,141.5,,,,156,over
+2026-12-22,NCAAB,401925666,2026-12-23T04:59:00+00:00,Alabama State Hornets,Hawai'i Rainbow Warriors,135.5,-113,-107,DraftKings,,,,,,145.74,136.5,,,,,,,,,136.5,,,,146,over
+2026-12-22,NCAAF,401874410,2026-12-22T22:00:00+00:00,Toledo Rockets,Georgia Southern Eagles,50.5,-118,-102,DraftKings,,,,,,48.61,50.5,,,,,,,,,50.5,,,,34,under
+2026-12-22,NCAAF,401874411,2026-12-23T01:30:00+00:00,Arizona State Sun Devils,Washington Huskies,46.5,-115,-105,DraftKings,8,47.12,45.50,-0.62,1.00,52.48,47.5,,,,,,,,,47.5,,,,64,over
+2026-12-22,NCAAW,401906072,2026-12-22T20:00:00+00:00,Southern Utah Thunderbirds,California Golden Bears,140.5,-110,-110,DraftKings,,,,,,132.97,140.5,,,,,,,,,140.5,,,,151,over
+2026-12-22,NCAAW,401923022,2026-12-22T23:00:00+00:00,Butler Bulldogs,Creighton Bluejays,132.5,-108,-112,DraftKings,10,131.50,131.50,1.00,1.00,129.26,132.5,,,,,,,,,132.5,,,,149,over
+2026-12-22,NHL,401892983,2026-12-23T00:00:00+00:00,St. Louis Blues,Tampa Bay Lightning,5.5,-125,+105,DraftKings,10,5.90,5.50,-0.40,0.00,6.34,5.5,,,,,,,,,5.5,,,,3,under
+2026-12-22,NHL,401892984,2026-12-23T00:00:00+00:00,Boston Bruins,New York Islanders,6.5,+105,-125,DraftKings,10,6.90,7.00,-0.40,-0.50,6.16,6.5,,,,,,,,,6.5,,,,7,over
+2026-12-22,NHL,401892985,2026-12-23T00:00:00+00:00,New Jersey Devils,New York Rangers,6.5,-105,-115,DraftKings,10,6.70,5.50,-0.20,1.00,7.13,6.5,,,,,,,,,6.5,,,,5,under
+2026-12-22,NHL,401892986,2026-12-23T00:00:00+00:00,Buffalo Sabres,Pittsburgh Penguins,6.5,-125,+105,DraftKings,10,6.90,6.50,-0.40,0.00,6.69,6.5,,,,,,,,,6.5,,,,7,over
+2026-12-22,NHL,401892987,2026-12-23T00:00:00+00:00,Montreal Canadiens,Columbus Blue Jackets,6.5,+114,-135,DraftKings,10,6.20,7.00,0.30,-0.50,6.10,6.5,,,,,,,,,6.5,,,,7,over
+2026-12-22,NHL,401892988,2026-12-23T00:00:00+00:00,Toronto Maple Leafs,Detroit Red Wings,5.5,-118,-102,DraftKings,10,6.10,6.00,-0.60,-0.50,6.01,5.5,,,,,,,,,5.5,,,,9,over
+2026-12-22,NHL,401892989,2026-12-23T01:00:00+00:00,Winnipeg Jets,Nashville Predators,6.5,+114,-135,DraftKings,10,5.50,5.50,1.00,1.00,6.39,6.5,,,,,,,,,6.5,,,,5,under
+2026-12-22,NHL,401892990,2026-12-23T01:00:00+00:00,Calgary Flames,Dallas Stars,5.5,-115,-105,DraftKings,10,7.50,7.00,-2.00,-1.50,5.87,5.5,,,,,,,,,5.5,,,,7,over
+2026-12-22,NHL,401892991,2026-12-23T01:00:00+00:00,Los Angeles Kings,Minnesota Wild,6.5,+114,-135,DraftKings,10,6.50,6.00,0.00,0.50,6.23,6.5,,,,,,,,,6.5,,,,12,over
+2026-12-22,NHL,401892993,2026-12-23T02:30:00+00:00,Vegas Golden Knights,Anaheim Ducks,6.5,-125,+105,DraftKings,10,6.20,7.00,0.30,-0.50,6.95,6.5,,,,,,,,,6.5,,,,4,under
+2026-12-22,NHL,401892992,2026-12-23T02:40:00+00:00,San Jose Sharks,Seattle Kraken,6.5,-142,+120,DraftKings,10,7.10,6.50,-0.60,0.00,7.04,6.5,,,,,,,,,6.5,,,,7,over
+2026-12-23,NBA,401910172,2026-12-24T00:00:00+00:00,Detroit Pistons,Atlanta Hawks,219.5,-107,-113,DraftKings,10,239.70,238.50,-20.20,-19.00,223.62,219.5,,,,,,,,,219.5,,,,,
+2026-12-23,NBA,401910173,2026-12-24T00:00:00+00:00,Charlotte Hornets,Orlando Magic,207.5,-110,-110,DraftKings,10,214.50,218.00,-7.00,-10.50,213.25,207.5,over,Lean,-110,207.5,1:55 PM,0.622,0.098,,207.5,,,,,
+2026-12-23,NBA,401910174,2026-12-24T00:00:00+00:00,Cleveland Cavaliers,Washington Wizards,224.5,-115,-105,DraftKings,10,240.20,249.00,-15.70,-24.50,226.69,224.5,,,,,,,,,224.5,,,,,
+2026-12-23,NBA,401910175,2026-12-24T00:30:00+00:00,Portland Trail Blazers,Boston Celtics,215.5,-114,-106,DraftKings,10,228.20,226.50,-12.70,-11.00,223.22,215.5,over,Lean,-114,215.5,1:55 PM,0.662,0.129,,215.5,,,,,
+2026-12-23,NBA,401910176,2026-12-24T00:30:00+00:00,San Antonio Spurs,Brooklyn Nets,215.5,-109,-111,DraftKings,10,225.20,231.00,-9.70,-15.50,221.03,215.5,over,Lean,-109,215.5,1:55 PM,0.618,0.096,,215.5,,,,,
+2026-12-23,NBA,401910177,2026-12-24T00:30:00+00:00,Chicago Bulls,Miami Heat,237.5,-108,-112,DraftKings,10,238.60,238.50,-1.10,-1.00,232.93,237.5,,,,,,,,,237.5,,,,,
+2026-12-23,NBA,401910178,2026-12-24T00:30:00+00:00,Utah Jazz,New York Knicks,223.5,-112,-108,DraftKings,10,230.20,228.00,-6.70,-4.50,223.94,223.5,,,,,,,,,223.5,,,,,
+2026-12-23,NBA,401910179,2026-12-24T00:30:00+00:00,Houston Rockets,Philadelphia 76ers,222.5,-112,-108,DraftKings,10,238.80,238.00,-16.30,-15.50,225.29,222.5,,,,,,,,,222.5,,,,,
+2026-12-23,NBA,401910180,2026-12-24T01:00:00+00:00,Toronto Raptors,Memphis Grizzlies,217.5,-107,-113,DraftKings,10,224.90,222.50,-7.40,-5.00,224.66,217.5,over,Lean,-107,217.5,1:55 PM,0.651,0.134,,217.5,,,,,
+2026-12-23,NBA,401910181,2026-12-24T01:00:00+00:00,Minnesota Timberwolves,Milwaukee Bucks,228.5,-114,-106,DraftKings,10,224.10,218.00,4.40,10.50,230.16,228.5,,,,,,,,,228.5,,,,,
+2026-12-23,NBA,401910182,2026-12-24T01:00:00+00:00,Oklahoma City Thunder,New Orleans Pelicans,225.5,-113,-107,DraftKings,10,217.50,221.50,8.00,4.00,227.38,225.5,,,,,,,,,225.5,,,,,
+2026-12-23,NBA,401910183,2026-12-24T02:00:00+00:00,Indiana Pacers,Phoenix Suns,224.5,-116,-105,DraftKings,10,228.00,229.00,-3.50,-4.50,230.38,224.5,over,Lean,-116,224.5,1:55 PM,0.625,0.088,,224.5,,,,,
+2026-12-23,NBA,401910184,2026-12-24T03:00:00+00:00,Denver Nuggets,Los Angeles Lakers,234.5,-108,-112,DraftKings,10,230.50,227.50,4.00,7.00,229.57,234.5,,,,,,,,,234.5,,,,,
+2026-12-23,NBA,401910185,2026-12-24T03:00:00+00:00,Dallas Mavericks,Sacramento Kings,227.5,-112,-108,DraftKings,10,224.40,220.00,3.10,7.50,226.41,227.5,,,,,,,,,227.5,,,,,
+2026-12-23,NBA,401910186,2026-12-24T03:30:00+00:00,Golden State Warriors,LA Clippers,229.5,-108,-112,DraftKings,10,212.00,211.50,17.50,18.00,228.69,229.5,,,,,,,,,229.5,,,,,
+2026-12-23,NCAAB,401928827,2026-12-23T19:00:00+00:00,Ohio Bobcats,Robert Morris Colonials,150.5,-107,-113,DraftKings,,,,,,142.95,150.5,,,,,,,,,150.5,,,,,
+2026-12-23,NCAAB,401920578,2026-12-23T20:00:00+00:00,Georgetown Hoyas,UConn Huskies,144.5,-111,-109,DraftKings,10,144.80,150.00,-0.30,-5.50,151.75,144.5,,,,,,,,,144.5,,,,,
+2026-12-23,NCAAB,401929173,2026-12-23T20:30:00+00:00,New Mexico Lobos,Boise State Broncos,162.5,-107,-113,DraftKings,10,154.30,159.50,8.20,3.00,162.72,162.5,,,,,,,,,162.5,,,,,
+2026-12-23,NCAAB,401920576,2026-12-23T23:00:00+00:00,Marquette Golden Eagles,Butler Bulldogs,146.5,-110,-110,DraftKings,10,139.00,139.00,7.50,7.50,146.94,146.5,,,,,,,,,146.5,,,,,
+2026-12-23,NCAAB,401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,167.5,-108,-112,DraftKings,4,161.50,164.00,6.00,3.50,165.75,167.5,,,,,,,,,167.5,,,,,
+2026-12-23,NCAAB,401911194,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,142.5,-109,-111,DraftKings,,,,,,148.74,142.5,,,,,,,,,142.5,,,,,
+2026-12-23,NCAAB,401920577,2026-12-24T01:00:00+00:00,St. John's Red Storm,Seton Hall Pirates,140.5,-108,-112,DraftKings,10,141.80,141.00,-1.30,-0.50,142.78,140.5,,,,,,,,,140.5,,,,,
+2026-12-23,NCAAB,401921738,2026-12-24T01:00:00+00:00,Idaho Vandals,Arizona State Sun Devils,145.5,-108,-112,DraftKings,,,,,,150.68,145.5,,,,,,,,,145.5,,,,,
+2026-12-23,NCAAF,401874412,2026-12-23T19:00:00+00:00,Louisiana Ragin' Cajuns,Jacksonville State Gamecocks,48.5,-112,-108,DraftKings,,,,,,55.79,48.5,,,,,,,,,48.5,,,,,
+2026-12-23,NCAAF,401874413,2026-12-23T22:30:00+00:00,UTSA Roadrunners,Air Force Falcons,53.5,-108,-112,DraftKings,,,,,,51.85,53.5,,,,,,,,,53.5,,,,,
+2026-12-23,NCAAF,401915245,2026-12-24T00:30:00+00:00,Stanford Cardinal,Oregon State Beavers,64.5,-115,-105,DraftKings,10,54.60,53.50,9.90,11.00,64.59,64.5,,,,,,,,,64.5,,,,,
+2026-12-23,NCAAF,401874414,2026-12-24T02:00:00+00:00,Liberty Flames,New Mexico Lobos,45.5,-108,-112,DraftKings,,,,,,50.76,45.5,,,,,,,,,45.5,,,,,
